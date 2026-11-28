@@ -196,7 +196,7 @@ python robot.py            # 然后把 robot.ino 烧进 Arduino
 
 ## 📄 License
 
-MIT © 2022 TYZQ
+MIT © 2022 ZoeyTwo
 
 <div align="center">
 <sub>如果这个项目对你有帮助，点个 ⭐ 是最好的鼓励</sub>
